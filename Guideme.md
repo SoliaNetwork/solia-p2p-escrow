@@ -3,6 +3,10 @@
 ## Overview
 This document details the complete process used to deploy the "Hello Solia" function in our P2P Anchor program to Solana Devnet.
 
+**Submission Repo**: `https://github.com/SoliaNetwork/solia-p2p-escrow`  
+**Smart Contract Repo**: `https://github.com/Solia-Network/solia_contracts.git`  
+**App Repo**: `https://github.com/SoliaNetwork/solia_app.git`  
+
 **Program ID**: `J9GcXnuwFQZqpA7rSXSt44Dt4zhtyZ1RQPZdSYfXWkpt`  
 **Admin Wallet**: `38pEhDFkYMbZ9zxwthvku8bvyY2oFULVjZhzNhsw9NRR`
 **Network**: Solana Devnet  

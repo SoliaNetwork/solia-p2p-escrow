@@ -9,6 +9,23 @@ USDC is programmatically locked in a Solana smart contract and only released und
 
 ---
 
+## Judge Quick Links
+
+This repository is the submission-facing repo.
+
+Primary links:
+- Submission repo: https://github.com/SoliaNetwork/solia-p2p-escrow
+- Smart contract repo: https://github.com/Solia-Network/solia_contracts.git
+- App repo: https://github.com/SoliaNetwork/solia_app.git
+
+Notes:
+- The smart contract repo above is the main contract development repo.
+- The app repo above contains the Solia application implementation.
+- See `SUBMISSION_LINKS.md` in this repository for the same links in one judge-facing document.
+
+
+---
+
 🔒 Core Value Proposition
 
 Solia combines:
